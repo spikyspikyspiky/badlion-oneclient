@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "blcosmetics",
+  "name": "Badlion Cosmetics for OneClient",
+  "version": "${version}",
+  "environment": "client",
+  "description": "Unofficial viewer for Badlion Client cosmetics and emotes, with your own cosmetics menu.",
+  "license": "All-Rights-Reserved",
+  "entrypoints": {
+    "client": ["blcosmetics.BadlionCosmetics"],
+    "oneconfig:toggle": ["blcosmetics.ModSwitch"]
+  },
+  "mixins": ["blcosmetics.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "1.8.9",
+    "oneconfigv1": ">=1.9.0"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "blcosmetics-parity-probe",
+  "name": "Badlion Cosmetics parity probe",
+  "version": "${version}",
+  "environment": "client",
+  "description": "Test-only: lets the side-by-side harness drive a singleplayer scene (world, camera, HUD). Never ship.",
+  "suggests": { "blcosmetics": "*" }
+}
